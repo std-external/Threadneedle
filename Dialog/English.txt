@@ -1,0 +1,3 @@
+﻿levelset_Threadneedle= Threadneedle
+Threadneedle_Threadneedle= Threadneedle
+Threadneedle_Threadneedle_A= Nine gaps, no floors to spare. Every one of them is one dash wide.

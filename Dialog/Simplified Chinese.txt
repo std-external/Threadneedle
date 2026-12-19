@@ -1,0 +1,3 @@
+﻿levelset_Threadneedle= 穿针
+Threadneedle_Threadneedle= 穿针
+Threadneedle_Threadneedle_A= 九道缝，一块多余的地都没有。每一道都只有一次冲刺那么宽。

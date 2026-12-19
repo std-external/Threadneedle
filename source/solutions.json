@@ -1,0 +1,42 @@
+{
+  "01-start": {
+    "mechanic": "hyper (7-tile gap) then super (11-tile gap)",
+    "solution": {
+      "label": "22-136",
+      "input": "22,R;1,R,D,X;1,R;1,R,J;12,R,J;136,R;1,R,X;3,R;12,R,J;150,R"
+    },
+    "berry_solution": {
+      "label": "22-136",
+      "input": "22,R;1,R,D,X;1,R;1,R,J;12,R,J;136,R;1,R,X;3,R;12,R,J;150,R"
+    },
+    "count": 21,
+    "berry_count": 11,
+    "notes": "verified in simulator: crosses 640 px, both berries picked (mask bits 3 and 1)"
+  },
+  "02-turn": {
+    "mechanic": "four crumbling pads across a pit, then super + hyper over two more gaps",
+    "solution": {
+      "label": "14-8-0-8-152",
+      "input": "14,R;12,R,J;8,R;12,R,J;0,R;12,R,J;8,R;12,R,J;152,R;1,R,X;3,R;12,R,J;18,R;1,R,D,X;4,R;12,R,J;150,R"
+    },
+    "berry_solution": {
+      "label": "14-8-0-8-152",
+      "input": "14,R;12,R,J;8,R;12,R,J;0,R;12,R,J;8,R;12,R,J;152,R;1,R,X;3,R;12,R,J;18,R;1,R,D,X;4,R;12,R,J;150,R"
+    },
+    "count": 64,
+    "berry_count": 64
+  },
+  "03-finish": {
+    "mechanic": "four hypers in a row over three gaps",
+    "solution": {
+      "label": "96",
+      "input": "24,R;1,R,D,X;2,R;1,R,J;12,R,J;0,R;1,R,D,X;8,R;1,R,J;12,R,J;96,R;1,R,D,X;0,R;1,R,J;12,R,J;0,R;1,R,D,X;8,R;1,R,J;12,R,J;150,R"
+    },
+    "berry_solution": {
+      "label": "96",
+      "input": "24,R;1,R,D,X;2,R;1,R,J;12,R,J;0,R;1,R,D,X;8,R;1,R,J;12,R,J;96,R;1,R,D,X;0,R;1,R,J;12,R,J;0,R;1,R,D,X;8,R;1,R,J;12,R,J;150,R"
+    },
+    "count": 5,
+    "berry_count": 0
+  }
+}

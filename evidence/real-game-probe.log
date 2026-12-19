@@ -1,0 +1,18 @@
+# Threadneedle real-game probe (Everest 1.6722, celeste-mac dotnet8 runtime, windowed 960x540)
+# date: 2026-12-19 21:03 CST; mods loaded: Threadneedle 1.0.0 + ThreadProbe 1.0.0 (dev-only probe, not shipped)
+# ThreadProbe parks the player on each room spawn and replays source/solutions.json frame by frame.
+
+(12/19/2026 21:02:34) [Everest] [Info] [core] Non-code module Threadneedle 1.0.0 registered.
+(12/19/2026 21:03:12) [Everest] [Info] [ThreadProbe] area found: id=11 sid=Threadneedle/Threadneedle title=穿针 levelset=穿针
+(12/19/2026 21:03:16) [Everest] [Info] [ThreadProbe] map has 3 rooms: 01-start,02-turn,03-finish
+(12/19/2026 21:03:17) [Everest] [Info] [ThreadProbe] RUN 01-start: settled, player=(36,160) facing=Right dashes=1 stamina=110
+(12/19/2026 21:03:22) [Everest] [Info] [ThreadProbe] RUN 01-start: PLAY OK room 01-start -> 02-turn after 310 input frames, player=(638,160)
+(12/19/2026 21:03:24) [Everest] [Info] [ThreadProbe] RUN 02-turn: settled, player=(668,160) facing=Right dashes=1 stamina=110
+(12/19/2026 21:03:31) [Everest] [Info] [ThreadProbe] RUN 02-turn: PLAY OK room 02-turn -> 03-finish after 377 input frames, player=(1278,160)
+(12/19/2026 21:03:33) [Everest] [Info] [ThreadProbe] RUN 03-finish: settled, player=(1308,160) facing=Right dashes=1 stamina=110
+(12/19/2026 21:03:39) [Everest] [Info] [ThreadProbe] RUN 03-finish: PLAY OK (finale) reached the right wall alive at frame 344, player=(1916,160)
+(12/19/2026 21:03:41) [Everest] [Info] [ThreadProbe] RUNS FINISHED
+(12/19/2026 21:03:45) [Everest] [Info] [ThreadProbe] TOUR room=01-start loaded ok: entities=22 bounds=0,0,640,180 player={X:36 Y:160}
+(12/19/2026 21:03:49) [Everest] [Info] [ThreadProbe] TOUR room=02-turn loaded ok: entities=26 bounds=640,0,640,180 player={X:668 Y:160}
+(12/19/2026 21:03:54) [Everest] [Info] [ThreadProbe] TOUR room=03-finish loaded ok: entities=27 bounds=1280,0,640,180 player={X:1308 Y:160}
+(12/19/2026 21:03:54) [Everest] [Info] [ThreadProbe] THREAD PROBE DONE all rooms loaded

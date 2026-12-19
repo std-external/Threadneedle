@@ -1,0 +1,6 @@
+- Name: ThreadProbe
+  Version: 1.0.0
+  DLL: ThreadProbe.dll
+  Dependencies:
+    - Name: Everest
+      Version: 1.4000.0
